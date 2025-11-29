@@ -54,8 +54,9 @@
 import axios from 'axios';
 
 // API manzillari
-const FAQ_API_BASE = 'https://faq-crud.onrender.com/api/faqs';
+// const FAQ_API_BASE = 'https://faq-crud.onrender.com/api/faqs';
 const AUTH_API_BASE = 'https://dummyjson.com/auth';
+const FAQ_API_BASE = 'https://68a6b3c3639c6a54e99f8b80.mockapi.io/dustim/Ruyhatdanutish';
 
 // ===== Auth (foydalanuvchi kirish) API =====
 export const authAPI = {
