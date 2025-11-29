@@ -16,7 +16,7 @@
 // export default Loyout;
 
 
-// src/components/layout.jsx
+
 import React from 'react';
 import { Layout as AntLayout } from 'antd';
 import Header from './header';

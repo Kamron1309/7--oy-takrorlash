@@ -1,4 +1,4 @@
-// src/hooks/useAuth.js
+
 import { useMutation, useQuery } from '@tanstack/react-query';
 import { authAPI } from '../api/Api';
 import { useAuthStore } from '../store/authStore';
